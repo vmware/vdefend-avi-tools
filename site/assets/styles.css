@@ -42,6 +42,7 @@
   --clr-forms-placeholder-color: var(--muted); --clr-forms-select-caret-color: var(--text);
   --clr-forms-select-option-color: var(--text); --clr-forms-select-option-background-color: var(--surface);
   --clr-link-color: var(--accent); --clr-link-hover-color: var(--accent); --clr-link-visited-color: var(--accent);
+  --clr-link-visited-color-hover: var(--accent); --clr-link-active-color: var(--accent);
   --clr-label-default-bg-color: transparent; --clr-label-blue-color: var(--text); --clr-label-light-blue-color: var(--text);
   --clr-label-gray-color: var(--text); --clr-label-orange-color: var(--text); --clr-label-purple-color: var(--text);
   --clr-label-blue-bg-color: transparent; --clr-label-light-blue-bg-color: transparent; --clr-label-gray-bg-color: transparent;
