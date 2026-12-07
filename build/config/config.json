@@ -1,5 +1,5 @@
 {
-  "site_url": "",
+  "site_url": "https://vmware.github.io/vdefend-avi-tools",
   "products": {
     "vdefend": {
       "label": "VMware vDefend",
