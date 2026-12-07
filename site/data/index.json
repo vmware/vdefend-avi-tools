@@ -214,7 +214,7 @@
       "url": "https://github.com/vmware/terraform-provider-ssp",
       "maintainer": "Broadcom",
       "source": "broadcom",
-      "updated": "2026-11-22",
+      "updated": "2026-12-03",
       "archived": false,
       "added": "2026-11-19"
     },
@@ -230,7 +230,7 @@
       "url": "https://github.com/vmware/terraform-provider-sspi",
       "maintainer": "Broadcom",
       "source": "broadcom",
-      "updated": "2026-11-24",
+      "updated": "2026-12-05",
       "archived": false,
       "added": "2026-11-19"
     },
@@ -306,9 +306,9 @@
         "idps",
         "virtual patching"
       ],
-      "url": "https://github.com/stijnvanveerdeghem-eng/vdefend-virtual-patching",
+      "url": "https://github.com/vmware/vdefend-virtual-patching",
       "maintainer": "stijnvanveerdeghem-eng",
-      "updated": "2026-10-30",
+      "updated": "2026-12-07",
       "source": "community",
       "archived": false,
       "added": "2026-11-10"

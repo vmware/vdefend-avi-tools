@@ -5,7 +5,7 @@
     "version": "1.0.0",
     "type": "script",
     "tags": ["idps", "virtual patching"],
-    "url": "https://github.com/stijnvanveerdeghem-eng/vdefend-virtual-patching",
+    "url": "https://github.com/vmware/vdefend-virtual-patching",
     "maintainer": "stijnvanveerdeghem-eng",
-    "updated": "2026-10-30"
+    "updated": "2026-12-07"
 }

@@ -14,12 +14,10 @@ A GitHub Pages index of scripts and utilities for VMware vDefend and Avi Load Ba
 | `build/config/config.json` | Site settings: allowed products, types and sources, `site_url`, `new_days` and `latest_count` (see [Configuration](#configuration)). |
 | `build/config/tags.json` | The controlled list of tags, as `{"tags": {"tag-name": "description"}}`. |
 | `build/config/added.json` | **Generated, but commit it.** Records the date each tool was first seen (see below). |
-| `tools/` | Tool code and scripts hosted in this repository, one folder per tool. Not part of the index; add an entry under `build/catalog/` to list a tool. |
 | `build/` | Everything that generates the website and README (this guide, the build script, update checker, schema, config, README template, Docker files). |
 | `build/check_updates.py` | Optional helper that looks up when each tool was last updated (see [Checking for updates](#checking-for-updates)). Not run by the build or CI. |
 | `.githooks/pre-commit` | Optional hook that rebuilds and stages the generated files (see [Adding a tool](#adding-a-tool)). |
 | `.github/workflows/pages.yml` | CI: validates and publishes the site (see [Publishing](#publishing)). |
-| `push_to_dev.sh` | Maintainer convenience script: builds, rsyncs the repo to a dev host and restarts the Docker stack there. The host is hard-coded at the top of the script; edit it before use. |
 | `site/` | The static website (`index.html`, `assets/`) that GitHub Pages publishes. Only this folder is published. |
 | `site/data/index.json` | **Generated.** The combined file the website loads. Don't edit it by hand. |
 | `README.md` | **Generated.** The public list of tools shown on the repository home page. Don't edit it by hand. |
@@ -51,7 +49,7 @@ A GitHub Pages index of scripts and utilities for VMware vDefend and Avi Load Ba
    - **Optional:** `source` (`broadcom` or `community`; defaults to `community`), `version` (shown as a badge), `maintainer`, `updated` (`YYYY-MM-DD`), `added` (`YYYY-MM-DD`, see [New tools](#new-tools)), `archived`, `archived_reason`, `featured`, and `update_source` (`release` or `commit`) and `release_tag_prefix` (both only used by `check_updates.py`). Any other field is rejected.
    - If the file is in a subfolder, adjust the `$schema` path (for example `../../schema/tool.schema.json` one level down). `$schema` is only an editor hint and is dropped from the generated index.
    - To retire a tool (for example its product is end of life), add `"archived": true` and, ideally, `"archived_reason": "..."`. Archived tools stay in the catalogue but are hidden from the website by default and listed under "Archived" at the bottom of the README. Visitors can reveal them with the website's **Archived** filter (Hide / Include / Only archived). They never show the NEW badge. `archived_reason` is shown as a tooltip on the ARCHIVED badge and is only allowed when `archived` is true.
-   - To highlight a tool, add `"featured": true`. Featured tools appear in a **Featured** band at the top of the website's default view (cards and table), in name order, and carry a small FEATURED badge in the main list. The band is hidden whenever a search, filter, the Starred filter or a page other than 1 is active, or when archived tools are shown. An archived tool cannot be featured.
+   - To highlight a tool, add `"featured": true`. Featured tools appear in a **Featured** band at the top of the website's default view (cards and table), in name order, and carry a small FEATURED badge in the main list. The band is hidden whenever a search, filter, the Starred filter or a page other than 1 is active, or when archived tools are shown. Best practice is to limit featured items to 3 so the screen does not get cluttered. An archived tool cannot be featured.
    - Only set `"source": "broadcom"` for tools that are Broadcom-owned or supported. Anything else is shown as Community.
    - `product` can list `vdefend`, `avi`, or both.
    - `url` can be a GitHub repo or any external link.

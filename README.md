@@ -3,7 +3,9 @@
 
 A central index of scripts and utilities for **VMware vDefend** and **VMware Avi Load Balancer**.
 
-**19 tools** · Most recent tool update: **2026-11-24**
+**Browse, search and filter these tools on the website: https://vmware.github.io/vdefend-avi-tools**
+
+**19 tools** · Most recent tool update: **2026-12-07**
 
 ## Latest additions
 
@@ -30,12 +32,12 @@ A central index of scripts and utilities for **VMware vDefend** and **VMware Avi
 | [PowerShell Module for Automating vDefend Security Services Platform (SSP) 5.2 Configuration & Instance Deployment](https://github.com/lamw/Broadcom.Community.VDefendSSP) | PowerShell Module to automate vDefend Security Services Platform (SSP) 5.2 Configuration & Instance Deployment. | 2026‑09‑19 |
 | [Terraform provider for VCFA](https://github.com/vmware/terraform-provider-vcfa) | The Terraform Provider for VMware Cloud Foundation Automation is a plugin for Terraform that allows you to interact with VMware Cloud Foundation Automation 9+ by Broadcom. | 2026‑09‑26 |
 | [Terraform provider for VMware NSX-T](https://github.com/vmware/terraform-provider-nsxt) | The Terraform Provider for VMware NSX is a plugin for Terraform that allows you to interact with VMware NSX. | 2026‑11‑13 |
-| [Terraform provider for VMware vDefend Security Services Platform (SSP)](https://github.com/vmware/terraform-provider-ssp) | Official Terraform provider for the VMware Security Services Platform (SSP) runtime cluster. | 2026‑11‑22 |
-| [Terraform provider for VMware vDefend Security Services Platform Installer (SSPI)](https://github.com/vmware/terraform-provider-sspi) | Official Terraform provider for the VMware vDefend Security Services Platform Installer (SSPI) — the Day-0/Day-1 bootstrap and lifecycle-management appliance for VMware Security Services Platform (SSP). | 2026‑11‑24 |
+| [Terraform provider for VMware vDefend Security Services Platform (SSP)](https://github.com/vmware/terraform-provider-ssp) | Official Terraform provider for the VMware Security Services Platform (SSP) runtime cluster. | 2026‑12‑03 |
+| [Terraform provider for VMware vDefend Security Services Platform Installer (SSPI)](https://github.com/vmware/terraform-provider-sspi) | Official Terraform provider for the VMware vDefend Security Services Platform Installer (SSPI) — the Day-0/Day-1 bootstrap and lifecycle-management appliance for VMware Security Services Platform (SSP). | 2026‑12‑05 |
 | [vcf-mgmt-wld-security](https://github.com/vmware-nsx/vcf-mgmt-wld-security) | Terraform configuration to automate the deployment of vDefend Distributed Firewall (DFW) policies that secure VMware Cloud Foundation (VCF) management components, including VCF Fleet, VCF Fleet management service, SDDC Manager, vCenter Servers, NSX Managers, vDefend Security Services Platfrom, Avi Load Balancer, etc. | 2026‑11‑24 |
 | [vDefend as Code via VCFA CCI](https://github.com/nnikodimov/vdefend-as-code) | Patterns and a working Terraform example for managing VMware Cloud Foundation (VCF) 9.1's vDefend security constructs — Distributed Firewall, Gateway Firewall, Security Profiles, Groups, Transit Gateway policy — as declarative, self-service Infrastructure-as-Code through VCF Automation's Cloud Consumption Interface (CCI). | 2026‑10‑02 |
 | [vDefend configuration for vSphere Supervisor + VKS](https://github.com/nnikodimov/vsphere-sup-vks-dfw) | vDefend Distributed Firewall configuration for a vSphere Supervisor + VKS environment. | 2026‑09‑24 |
-| [vDefend IDPS Virtual Patching Automation](https://github.com/stijnvanveerdeghem-eng/vdefend-virtual-patching) | Python-based automation tool that demonstrates the power of vDefend IDPS for virtual patching. It integrates with Nessus vulnerability scans to automatically deploy targeted IDPS signatures to protect vulnerable workloads. | 2026‑10‑30 |
+| [vDefend IDPS Virtual Patching Automation](https://github.com/vmware/vdefend-virtual-patching) | Python-based automation tool that demonstrates the power of vDefend IDPS for virtual patching. It integrates with Nessus vulnerability scans to automatically deploy targeted IDPS signatures to protect vulnerable workloads. | 2026‑12‑07 |
 | [vks-secure-3tierapp](https://github.com/nnikodimov/vks-secure-3tierapp) | Terraform example to configure vDefend policies for the 3tierapp workload | 2026‑09‑24 |
 | [VMFlowGen](https://repo.vmware.com/nsx-tpm/vmflowgen/) | VMFlowgen is a free, lightweight virtual appliance developed by Broadcom/VMware to generate realistic network traffic and test security controls like the Broadcom TechDocs vDefend Distributed Firewall, IDS/IPS, and Malware Prevention | 2026‑01‑28 |
 | [VMFlowGen HOL-2670 Topologies](https://github.com/Broadcom/HOL-2670/tree/main/vmflowgen) | VMFlowGen Topologies for HOL-2670 VMware vDefend Firewall with Advanced Threat Prevention | 2026‑03‑02 |
