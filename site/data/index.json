@@ -214,7 +214,7 @@
       "url": "https://github.com/vmware/terraform-provider-ssp",
       "maintainer": "Broadcom",
       "source": "broadcom",
-      "updated": "2026-12-03",
+      "updated": "2026-12-14",
       "archived": false,
       "added": "2026-11-19"
     },
@@ -230,7 +230,7 @@
       "url": "https://github.com/vmware/terraform-provider-sspi",
       "maintainer": "Broadcom",
       "source": "broadcom",
-      "updated": "2026-12-05",
+      "updated": "2026-12-14",
       "archived": false,
       "added": "2026-11-19"
     },
@@ -273,6 +273,27 @@
       "source": "community",
       "archived": false,
       "added": "2026-10-02"
+    },
+    {
+      "id": "vdefend-config-migrator",
+      "name": "vDefend Config Migrator",
+      "description": "Automate the migration of vDefend objects from one NSX instance to another",
+      "product": [
+        "vdefend"
+      ],
+      "type": "script",
+      "tags": [
+        "distributed-firewall"
+      ],
+      "url": "https://github.com/vmware/vdefend-coe-tools/tree/main/tools/vdefend-config-migrator",
+      "maintainer": "jpolcar-broadcom",
+      "featured": true,
+      "archived": false,
+      "source": "broadcom",
+      "update_source": "commit",
+      "updated": "2026-12-15",
+      "version": "2.1.0",
+      "added": "2026-12-15"
     },
     {
       "id": "vsphere-sup-vks-dfw",
