@@ -1,0 +1,15 @@
+{
+    "name": "vDefend Config Migrator",
+    "description": "Automate the migration of vDefend objects from one NSX instance to another",
+    "product": ["vdefend"],
+    "type": "script",
+    "tags": ["distributed-firewall"],
+    "url": "https://github.com/vmware/vdefend-coe-tools/tree/main/tools/vdefend-config-migrator",
+    "maintainer": "jpolcar-broadcom",
+    "featured": true,
+    "archived": false,
+    "source": "broadcom",
+    "update_source": "commit",
+    "updated": "2026-12-15",
+    "version": "2.1.0"
+}
