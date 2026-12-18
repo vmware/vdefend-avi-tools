@@ -1,0 +1,14 @@
+{
+    "name": "vDefend DFW Effective Rule Report",
+    "description": "Automate the collection of effective vDefend Distributed Firewall (DFW) rules applied at the VM vNIC level, and export the data into a report",
+    "product": ["vdefend"],
+    "type": "script",
+    "tags": ["distributed-firewall"],
+    "url": "https://github.com/vmware/vdefend-coe-tools/tree/main/tools/vdefend-effective-rule-report",
+    "updated": "2026-12-18",
+    "maintainer": "jpolcar-broadcom",
+    "featured": true,
+    "archived": false,
+    "source": "broadcom",
+    "update_source": "commit"
+}

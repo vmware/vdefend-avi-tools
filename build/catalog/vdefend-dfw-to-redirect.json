@@ -1,0 +1,15 @@
+{
+    "name": "DFW-to-Redirect-Clone",
+    "description": "Copies a Distributed Firewall (DFW) Security Policy and its rules into a Redirection Policy that points to a Service Chain, all on the same NSX Manager.",
+    "product": ["vdefend"],
+    "type": "script",
+    "tags": ["distributed-firewall"],
+    "url": "https://github.com/vmware/vdefend-coe-tools/tree/main/tools/vdefend-dfw-to-redirect",
+    "updated": "2026-12-18",
+    "maintainer": "jpolcar-broadcom",
+    "featured": false,
+    "archived": false,
+    "source": "broadcom",
+    "update_source": "commit",
+    "version": "2.1.0"
+}

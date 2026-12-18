@@ -1,0 +1,15 @@
+{
+    "name": "vDefend DFW Assessment",
+    "description": "Assess and analyze VMware NSX vDefend DFW deployments to identify optimization opportunities, compliance issues, and configuration insights.",
+    "product": ["vdefend"],
+    "type": "script",
+    "tags": ["distributed-firewall"],
+    "url": "https://github.com/vmware/vdefend-coe-tools/tree/main/tools/vdefend-dfw-assessment",
+    "updated": "2026-12-18",
+    "maintainer": "HarikrishnanT",
+    "featured": true,
+    "archived": false,
+    "source": "broadcom",
+    "update_source": "commit",
+    "version": "1.2.0"
+}
